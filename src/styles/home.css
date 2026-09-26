@@ -34,6 +34,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 28px;background
 
 /* AGENTS FUSION, NEW badge in nav */
 .nav-new-badge{display:inline-flex;align-items:center;justify-content:center;margin-left:6px;padding:2px 7px;border-radius:10px;background:linear-gradient(90deg,#00B4A6 0%,#B8956A 100%);color:#fff!important;font-size:9px;font-weight:800;letter-spacing:.6px;line-height:1;vertical-align:middle;box-shadow:0 2px 8px rgba(184,149,106,.35)}
+nav ul li a.nav-agents{display:inline-flex;align-items:center;gap:6px;font-weight:600;background:var(--gradient-h);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important;transition:opacity .2s}
+nav ul li a.nav-agents:hover{opacity:.8}
+nav ul li a.nav-agents svg{width:14px;height:14px;flex-shrink:0;fill:var(--mid);-webkit-text-fill-color:initial}
 
 /* "NOUVELLE OFFRE" pill in hero */
 .agents-new-pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:24px;background:rgba(184,149,106,.12);border:1px solid rgba(184,149,106,.3);color:#D4B594;font-size:12px;font-weight:600;letter-spacing:.3px;margin-bottom:18px}
