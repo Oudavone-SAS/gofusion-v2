@@ -289,3 +289,114 @@ nav.main .cta:hover{background:var(--ed-navy)}
   nav.main ul{display:none}
   .proof-stat{font-size:54px}
 }
+
+/* === Marquee logos (defilant) === */
+.ed-home .marquee-track-logos{overflow:hidden;position:relative;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%)}
+.ed-home .marquee-row{display:flex;gap:64px;align-items:center;width:max-content;animation:ed-marquee 42s linear infinite}
+.ed-home .marquee-row img{height:38px;width:auto;max-width:150px;object-fit:contain;flex-shrink:0;filter:grayscale(100%) opacity(.65);transition:filter .3s}
+.ed-home .marquee-row img:hover{filter:grayscale(0%) opacity(1)}
+@keyframes ed-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (max-width:900px){.ed-home .marquee-row img{height:30px}}
+
+/* === Go Fusion deep dive (gofocus) === */
+.ed-home .gofocus{padding:120px 0;background:var(--ed-paper)}
+.ed-home .gofocus h2{font-family:'Fraunces',serif;font-weight:500;font-size:52px;line-height:1.1;letter-spacing:-1.2px;color:var(--ed-ink);margin-bottom:20px;text-align:center}
+.ed-home .gofocus h2 em{font-style:italic;position:relative;white-space:nowrap}
+.ed-home .gofocus h2 em::after{content:'';position:absolute;left:0;right:0;bottom:4px;height:3px;background:var(--ed-accent);border-radius:2px}
+.ed-home .gofocus .section-sub{text-align:center;font-size:17px;line-height:1.65;color:var(--ed-body);max-width:780px;margin:0 auto 64px}
+.ed-home .gf-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto auto;gap:24px;max-width:1120px;margin:0 auto}
+.ed-home .gf-card{background:#fff;border:1px solid var(--ed-line);border-radius:4px;padding:36px 32px;position:relative;transition:border-color .3s,transform .3s}
+.ed-home .gf-card:hover{border-color:var(--ed-ink);transform:translateY(-2px)}
+.ed-home .gf-card-main{grid-column:1;grid-row:1 / span 2;background:var(--ed-ink);color:#fff;padding:48px 44px;overflow:hidden}
+.ed-home .gf-card-main::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--ed-accent)}
+.ed-home .gf-step{font-family:'Fraunces',serif;font-weight:500;font-size:14px;letter-spacing:.3px;color:var(--ed-muted);margin-bottom:18px}
+.ed-home .gf-card-main .gf-step{color:rgba(255,255,255,.55)}
+.ed-home .gf-card h3{font-family:'Fraunces',serif;font-weight:500;font-size:22px;line-height:1.2;letter-spacing:-.4px;color:var(--ed-ink);margin-bottom:12px}
+.ed-home .gf-card-main h3{color:#fff;font-size:30px}
+.ed-home .gf-card p{font-size:14.5px;line-height:1.6;color:var(--ed-body)}
+.ed-home .gf-card-main p{color:rgba(255,255,255,.78);font-size:16px}
+.ed-home .gf-card p strong{color:var(--ed-ink);font-weight:600}
+.ed-home .gf-card-main p strong{color:#fff}
+.ed-home .gf-cta-row{display:flex;gap:14px;justify-content:center;align-items:center;margin-top:56px;flex-wrap:wrap}
+.ed-home .gf-cta-row .tel-link{color:var(--ed-ink);text-decoration:none;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px;padding-left:14px;border-left:1px solid var(--ed-line);margin-left:6px}
+.ed-home .gf-cta-row .tel-link::before{content:'☎';opacity:.6}
+@media (max-width:900px){
+  .ed-home .gofocus h2{font-size:38px}
+  .ed-home .gf-grid{grid-template-columns:1fr;gap:16px}
+  .ed-home .gf-card-main{grid-column:auto;grid-row:auto;padding:36px 28px}
+  .ed-home .gf-card-main h3{font-size:24px}
+}
+
+/* === Partner cards (cas d'usage) === */
+.ed-home .uc-partners{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:1120px;margin:0 auto}
+.ed-home .uc-partner{background:#fff;border:1px solid var(--ed-line);border-radius:4px;padding:36px 32px;transition:border-color .3s,transform .3s}
+.ed-home .uc-partner:hover{border-color:var(--ed-ink);transform:translateY(-2px)}
+.ed-home .uc-partner-head{display:flex;align-items:center;gap:20px;margin-bottom:22px;padding-bottom:22px;border-bottom:1px dashed var(--ed-line)}
+.ed-home .uc-partner-logo{width:84px;height:48px;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+.ed-home .uc-partner-logo img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(100%)}
+.ed-home .uc-partner-meta{flex:1;min-width:0}
+.ed-home .uc-partner-tag{font-size:10.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--ed-muted);margin-bottom:6px}
+.ed-home .uc-partner h3{font-family:'Fraunces',serif;font-weight:500;font-size:24px;line-height:1.15;letter-spacing:-.4px;color:var(--ed-ink);margin:0}
+.ed-home .uc-partner p{font-size:15px;line-height:1.65;color:var(--ed-body);margin:0}
+.ed-home .uc-partner p strong{color:var(--ed-ink);font-weight:600}
+@media (max-width:900px){
+  .ed-home .uc-partners{grid-template-columns:1fr;gap:16px}
+  .ed-home .uc-partner{padding:28px 24px}
+  .ed-home .uc-partner-head{flex-direction:column;align-items:flex-start;gap:14px}
+}
+
+/* === Two ways (gf-dual) === */
+.ed-home .gf-dual{display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:stretch;max-width:1200px;margin:0 auto}
+.ed-home .gf-way{background:#fff;border:1px solid var(--ed-line);border-radius:4px;padding:40px 36px;position:relative;display:flex;flex-direction:column;transition:border-color .3s,transform .3s}
+.ed-home .gf-way:hover{border-color:var(--ed-ink);transform:translateY(-2px)}
+
+/* Voie 2 featured : cadre en gradient de la marque */
+.ed-home .gf-way-b{background:#fff;padding:3px;border:none;border-radius:6px;background:linear-gradient(135deg,#00B4A6 0%,#7B5EA7 50%,#E91E8C 100%)}
+.ed-home .gf-way-b::before{content:'';position:absolute;inset:3px;background:#fff;border-radius:4px;z-index:0}
+.ed-home .gf-way-b > *{position:relative;z-index:1}
+.ed-home .gf-way-b{padding:43px 39px}
+.ed-home .gf-way-b:hover{transform:translateY(-3px)}
+.ed-home .gf-way-featured-ribbon{position:absolute;top:-1px;right:24px;background:linear-gradient(90deg,#00B4A6,#7B5EA7,#E91E8C);color:#fff;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 12px;border-radius:0 0 4px 4px;z-index:2}
+
+.ed-home .gf-way-tag{font-size:10.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--ed-muted);margin-bottom:22px}
+.ed-home .gf-way-b .gf-way-tag{background:linear-gradient(90deg,#00B4A6,#7B5EA7,#E91E8C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ed-home .gf-way-icon{width:56px;height:56px;border:1px solid var(--ed-line);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--ed-ink);margin-bottom:24px}
+.ed-home .gf-way-icon svg{width:30px;height:30px}
+.ed-home .gf-way-b .gf-way-icon{border:none;background:linear-gradient(135deg,#00B4A6 0%,#7B5EA7 50%,#E91E8C 100%);color:#fff}
+.ed-home .gf-way h3{font-family:'Fraunces',serif;font-weight:500;font-size:28px;line-height:1.15;letter-spacing:-.6px;color:var(--ed-ink);margin-bottom:16px}
+.ed-home .gf-way-b h3{font-size:30px}
+.ed-home .gf-way-lead{font-size:15.5px;line-height:1.65;color:var(--ed-body);margin-bottom:22px}
+.ed-home .gf-way-lead strong{color:var(--ed-ink);font-weight:600}
+.ed-home .gf-way-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.ed-home .gf-way-list li{position:relative;padding-left:22px;font-size:14.5px;line-height:1.5;color:var(--ed-body)}
+.ed-home .gf-way-list li::before{content:'';position:absolute;left:0;top:7px;width:12px;height:2px;background:var(--ed-accent)}
+.ed-home .gf-way-quotes{list-style:none;padding:0;margin:0 0 18px;display:flex;flex-direction:column;gap:10px}
+.ed-home .gf-way-quotes li{font-family:'Fraunces',serif;font-style:italic;font-size:15.5px;line-height:1.45;color:var(--ed-ink);padding:10px 14px;border-left:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#00B4A6,#7B5EA7,#E91E8C) border-box;border:1px solid transparent;border-radius:3px}
+.ed-home .gf-way-foot{font-size:13px;line-height:1.5;color:var(--ed-muted);margin-top:auto}
+.ed-home .gf-or{display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-style:italic;font-size:22px;color:var(--ed-muted);position:relative}
+.ed-home .gf-or span{background:#fff;border:1px solid var(--ed-line);width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:1}
+.ed-home .gf-or::before{content:'';position:absolute;top:50%;left:50%;width:1px;height:70%;background:var(--ed-line);transform:translate(-50%,-50%)}
+
+/* "Vous gardez la main" banner */
+.ed-home .gf-handson{max-width:1120px;margin:40px auto 0;background:linear-gradient(90deg,rgba(0,180,166,.06),rgba(123,94,167,.06),rgba(233,30,140,.06));border:1px solid var(--ed-line);border-radius:4px;padding:22px 28px;display:flex;align-items:center;gap:18px}
+.ed-home .gf-handson-icon{width:40px;height:40px;background:#fff;border:1px solid var(--ed-line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#00B4A6;flex-shrink:0}
+.ed-home .gf-handson-icon svg{width:20px;height:20px}
+.ed-home .gf-handson-text{font-size:15.5px;line-height:1.5;color:var(--ed-ink)}
+.ed-home .gf-handson-text strong{font-weight:700}
+
+@media (max-width:900px){
+  .ed-home .gf-dual{grid-template-columns:1fr;gap:16px}
+  .ed-home .gf-or{height:48px}
+  .ed-home .gf-or::before{width:70%;height:1px}
+  .ed-home .gf-way{padding:30px 24px}
+  .ed-home .gf-way h3{font-size:22px}
+  .ed-home .gf-handson{flex-direction:column;align-items:flex-start;text-align:left}
+}
+
+/* Partner cards head: logo centré, pas de h3 */
+.ed-home .uc-partner-head{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:20px;padding-bottom:20px;border-bottom:1px dashed var(--ed-line)}
+.ed-home .uc-partner-logo{width:auto;height:52px;display:flex;align-items:center;justify-content:flex-start}
+.ed-home .uc-partner-logo img{max-width:180px;max-height:100%;object-fit:contain;filter:grayscale(100%);transition:filter .3s}
+.ed-home .uc-partner:hover .uc-partner-logo img{filter:grayscale(0%)}
+.ed-home .uc-partner-tag{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--ed-muted);line-height:1.4}
+.ed-home .gf-way-quotes-intro{font-size:12.5px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--ed-muted);margin:0 0 10px}
