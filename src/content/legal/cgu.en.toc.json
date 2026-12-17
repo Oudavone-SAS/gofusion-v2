@@ -1,57 +1,13 @@
 [
-  {
-    "id": "article-1-definitions",
-    "label": "DEFINITIONS",
-    "num": "Art. 1"
-  },
-  {
-    "id": "article-2-objet",
-    "label": "PURPOSE",
-    "num": "Art. 2"
-  },
-  {
-    "id": "article-3-acceptation",
-    "label": "ACCEPTANCE",
-    "num": "Art. 3"
-  },
-  {
-    "id": "article-4-acces-a-lapplication-et-aux-services",
-    "label": "ACCESS TO THE APPLICATION AND SERVICES",
-    "num": "Art. 4"
-  },
-  {
-    "id": "article-5-conditions-dutilisation-de-lapplication-et-des-services",
-    "label": "TERMS OF USE OF THE APPLICATION AND SERVICES",
-    "num": "Art. 5"
-  },
-  {
-    "id": "article-6-obligations-garanties-et-responsabilite-doudavone",
-    "label": "OUDAVONE'S OBLIGATIONS, WARRANTIES AND LIABILITY",
-    "num": "Art. 6"
-  },
-  {
-    "id": "article-7-propriete-intellectuelle",
-    "label": "INTELLECTUAL PROPERTY",
-    "num": "Art. 7"
-  },
-  {
-    "id": "article-8-donnees-personnelles",
-    "label": "PERSONAL DATA",
-    "num": "Art. 8"
-  },
-  {
-    "id": "article-9-duree-et-terme-des-cgu",
-    "label": "TERM AND TERMINATION",
-    "num": "Art. 9"
-  },
-  {
-    "id": "article-10-dispositions-diverses",
-    "label": "MISCELLANEOUS",
-    "num": "Art. 10"
-  },
-  {
-    "id": "article-11-loi-applicable-litiges",
-    "label": "GOVERNING LAW, DISPUTES",
-    "num": "Art. 11"
-  }
+  { "id": "article-1-definitions", "label": "Article 1. Definitions" },
+  { "id": "article-2-purpose", "label": "Article 2. Purpose" },
+  { "id": "article-3-acceptance", "label": "Article 3. Acceptance" },
+  { "id": "article-4-access", "label": "Article 4. Access to the Platform" },
+  { "id": "article-5-use", "label": "Article 5. Use of the Platform" },
+  { "id": "article-6-oudavone-obligations", "label": "Article 6. OUDAVONE's obligations and liability" },
+  { "id": "article-7-ip", "label": "Article 7. Intellectual property" },
+  { "id": "article-8-data", "label": "Article 8. Personal data" },
+  { "id": "article-9-term", "label": "Article 9. Term and termination" },
+  { "id": "article-10-misc", "label": "Article 10. Miscellaneous" },
+  { "id": "article-11-law-disputes", "label": "Article 11. Governing law and disputes" }
 ]

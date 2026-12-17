@@ -1,52 +1,14 @@
 [
-  {
-    "id": "who-does-what",
-    "label": "Who does what",
-    "num": "1"
-  },
-  {
-    "id": "what-we-process",
-    "label": "What we process",
-    "num": "2"
-  },
-  {
-    "id": "what-your-employer-sees-and-what-it-does-not",
-    "label": "What your employer sees, and what it does not",
-    "num": "3"
-  },
-  {
-    "id": "artificial-intelligence",
-    "label": "Artificial intelligence",
-    "num": "4"
-  },
-  {
-    "id": "where-your-data-goes",
-    "label": "Where your data goes",
-    "num": "5"
-  },
-  {
-    "id": "for-how-long",
-    "label": "For how long",
-    "num": "6"
-  },
-  {
-    "id": "your-rights",
-    "label": "Your rights",
-    "num": "7"
-  },
-  {
-    "id": "how-we-protect-this-data",
-    "label": "How we protect this data",
-    "num": "8"
-  },
-  {
-    "id": "contact-us",
-    "label": "Contact us",
-    "num": "9"
-  },
-  {
-    "id": "the-www-gofusion-fr-website",
-    "label": "The www.gofusion.fr website",
-    "num": "10"
-  }
+  { "id": "preamble", "label": "1. Preamble and commitment" },
+  { "id": "controller", "label": "2. Data controller" },
+  { "id": "data-collected", "label": "3. Data collected" },
+  { "id": "purposes", "label": "4. Purposes" },
+  { "id": "legal-basis", "label": "5. Legal basis" },
+  { "id": "retention", "label": "6. Retention periods" },
+  { "id": "recipients", "label": "7. Data recipients" },
+  { "id": "hosting-location", "label": "8. Hosting and location" },
+  { "id": "your-rights", "label": "9. Your rights" },
+  { "id": "cookies", "label": "10. Cookies and trackers" },
+  { "id": "security", "label": "11. Data security" },
+  { "id": "changes", "label": "12. Changes to this policy" }
 ]

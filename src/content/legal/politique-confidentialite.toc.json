@@ -1,52 +1,14 @@
 [
-  {
-    "id": "qui-fait-quoi",
-    "label": "Qui fait quoi",
-    "num": "1"
-  },
-  {
-    "id": "ce-que-nous-traitons",
-    "label": "Ce que nous traitons",
-    "num": "2"
-  },
-  {
-    "id": "ce-que-votre-employeur-voit-et-ce-quil-ne-voit-pas",
-    "label": "Ce que votre employeur voit, et ce qu’il ne voit pas",
-    "num": "3"
-  },
-  {
-    "id": "intelligence-artificielle",
-    "label": "Intelligence artificielle",
-    "num": "4"
-  },
-  {
-    "id": "ou-vont-vos-donnees",
-    "label": "Où vont vos données",
-    "num": "5"
-  },
-  {
-    "id": "combien-de-temps",
-    "label": "Combien de temps",
-    "num": "6"
-  },
-  {
-    "id": "vos-droits",
-    "label": "Vos droits",
-    "num": "7"
-  },
-  {
-    "id": "comment-nous-protegeons-ces-donnees",
-    "label": "Comment nous protégeons ces données",
-    "num": "8"
-  },
-  {
-    "id": "nous-ecrire",
-    "label": "Nous écrire",
-    "num": "9"
-  },
-  {
-    "id": "le-site-www-gofusion-fr",
-    "label": "Le site www.gofusion.fr",
-    "num": "10"
-  }
+  { "id": "preambule", "label": "1. Préambule et engagement" },
+  { "id": "responsable-traitement", "label": "2. Responsable de traitement" },
+  { "id": "donnees-collectees", "label": "3. Données collectées" },
+  { "id": "finalites", "label": "4. Finalités du traitement" },
+  { "id": "bases-legales", "label": "5. Bases légales" },
+  { "id": "duree-conservation", "label": "6. Durée de conservation" },
+  { "id": "destinataires", "label": "7. Destinataires des données" },
+  { "id": "hebergement-localisation", "label": "8. Hébergement et localisation" },
+  { "id": "vos-droits", "label": "9. Vos droits" },
+  { "id": "cookies-traceurs", "label": "10. Cookies et traceurs" },
+  { "id": "securite", "label": "11. Sécurité des données" },
+  { "id": "modifications", "label": "12. Modifications de la politique" }
 ]

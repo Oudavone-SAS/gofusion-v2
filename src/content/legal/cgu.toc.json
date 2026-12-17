@@ -1,57 +1,13 @@
 [
-  {
-    "id": "article-1-definitions",
-    "label": "DÉFINITIONS",
-    "num": "Art. 1"
-  },
-  {
-    "id": "article-2-objet",
-    "label": "OBJET",
-    "num": "Art. 2"
-  },
-  {
-    "id": "article-3-acceptation",
-    "label": "ACCEPTATION",
-    "num": "Art. 3"
-  },
-  {
-    "id": "article-4-acces-a-lapplication-et-aux-services",
-    "label": "ACCÈS À L’APPLICATION ET AUX SERVICES",
-    "num": "Art. 4"
-  },
-  {
-    "id": "article-5-conditions-dutilisation-de-lapplication-et-des-services",
-    "label": "CONDITIONS D’UTILISATION DE L’APPLICATION ET DES SERVICES",
-    "num": "Art. 5"
-  },
-  {
-    "id": "article-6-obligations-garanties-et-responsabilite-doudavone",
-    "label": "OBLIGATIONS, GARANTIES ET RESPONSABILITÉ D’OUDAVONE",
-    "num": "Art. 6"
-  },
-  {
-    "id": "article-7-propriete-intellectuelle",
-    "label": "PROPRIÉTÉ INTELLECTUELLE",
-    "num": "Art. 7"
-  },
-  {
-    "id": "article-8-donnees-personnelles",
-    "label": "DONNÉES PERSONNELLES",
-    "num": "Art. 8"
-  },
-  {
-    "id": "article-9-duree-et-terme-des-cgu",
-    "label": "DURÉE ET TERME DES CGU",
-    "num": "Art. 9"
-  },
-  {
-    "id": "article-10-dispositions-diverses",
-    "label": "DISPOSITIONS DIVERSES",
-    "num": "Art. 10"
-  },
-  {
-    "id": "article-11-loi-applicable-litiges",
-    "label": "LOI APPLICABLE, LITIGES",
-    "num": "Art. 11"
-  }
+  { "id": "article-1-definitions", "label": "Article 1. Définitions" },
+  { "id": "article-2-objet", "label": "Article 2. Objet" },
+  { "id": "article-3-acceptation", "label": "Article 3. Acceptation" },
+  { "id": "article-4-acces", "label": "Article 4. Accès à la Plateforme" },
+  { "id": "article-5-utilisation", "label": "Article 5. Utilisation de la Plateforme" },
+  { "id": "article-6-obligations-oudavone", "label": "Article 6. Obligations et responsabilité d'OUDAVONE" },
+  { "id": "article-7-propriete-intellectuelle", "label": "Article 7. Propriété intellectuelle" },
+  { "id": "article-8-donnees", "label": "Article 8. Données personnelles" },
+  { "id": "article-9-duree", "label": "Article 9. Durée et résiliation" },
+  { "id": "article-10-dispositions-diverses", "label": "Article 10. Dispositions diverses" },
+  { "id": "article-11-loi-litiges", "label": "Article 11. Loi applicable et litiges" }
 ]

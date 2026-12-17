@@ -1,17 +1,12 @@
 [
-  {
-    "id": "identite-de-lediteur",
-    "label": "PUBLISHER IDENTITY",
-    "num": "1"
-  },
-  {
-    "id": "nous-contacter",
-    "label": "CONTACT US",
-    "num": "2"
-  },
-  {
-    "id": "hebergement",
-    "label": "HOSTING",
-    "num": "3"
-  }
+  { "id": "publisher", "label": "1. Site publisher" },
+  { "id": "hosting", "label": "2. Hosting" },
+  { "id": "activity", "label": "3. Publisher's activity" },
+  { "id": "ip", "label": "4. Intellectual property" },
+  { "id": "links", "label": "5. Hyperlinks" },
+  { "id": "liability", "label": "6. Publisher's liability" },
+  { "id": "data", "label": "7. Personal data" },
+  { "id": "cookies", "label": "8. Cookies" },
+  { "id": "governing-law", "label": "9. Governing law" },
+  { "id": "contact", "label": "10. Contact" }
 ]

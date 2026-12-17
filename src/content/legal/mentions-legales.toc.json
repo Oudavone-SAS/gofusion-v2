@@ -1,17 +1,12 @@
 [
-  {
-    "id": "identite-de-lediteur",
-    "label": "IDENTITÉ DE L’ÉDITEUR",
-    "num": "1"
-  },
-  {
-    "id": "nous-contacter",
-    "label": "NOUS CONTACTER",
-    "num": "2"
-  },
-  {
-    "id": "hebergement",
-    "label": "HÉBERGEMENT",
-    "num": "3"
-  }
+  { "id": "editeur-du-site", "label": "1. Éditeur du site" },
+  { "id": "hebergement", "label": "2. Hébergement du site" },
+  { "id": "activite", "label": "3. Activité de l'éditeur" },
+  { "id": "propriete-intellectuelle", "label": "4. Propriété intellectuelle" },
+  { "id": "liens-hypertextes", "label": "5. Liens hypertextes" },
+  { "id": "responsabilite", "label": "6. Responsabilité de l'éditeur" },
+  { "id": "donnees-personnelles", "label": "7. Données personnelles" },
+  { "id": "cookies", "label": "8. Cookies" },
+  { "id": "droit-applicable", "label": "9. Droit applicable" },
+  { "id": "contact", "label": "10. Contact" }
 ]
