@@ -19,6 +19,20 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:16px 28px;background
 .cross-site-band a.cs-cta{display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;background:var(--gradient-h);color:#fff!important;font-weight:700;font-size:13.5px;text-decoration:none;transition:transform .2s,box-shadow .2s;white-space:nowrap}
 .cross-site-band a.cs-cta:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(233,30,140,.3)}
 @media(max-width:720px){.cross-site-band .inner{flex-direction:column;text-align:center;gap:14px}.nav-tel{display:none}}
+.fus-section-proof{padding:96px 0;background:linear-gradient(180deg,var(--dark) 0%,#0E232F 100%);border-top:1px solid var(--dark-border)}
+.fus-proof-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:1080px;margin:40px auto 0}
+.fus-proof-card{background:var(--dark-card);border:1px solid var(--dark-border);border-radius:var(--radius);padding:28px 26px;transition:all .3s;position:relative;overflow:hidden}
+.fus-proof-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gradient-h);opacity:0;transition:opacity .3s}
+.fus-proof-card:hover::before{opacity:1}
+.fus-proof-card:hover{border-color:rgba(0,180,166,.2);transform:translateY(-3px)}
+.fus-proof-badge{display:inline-flex;align-items:center;padding:4px 10px;border-radius:12px;background:rgba(0,180,166,.12);color:#5EE5D6;border:1px solid rgba(0,180,166,.25);font-size:10.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px}
+.fus-proof-card h3{font-family:'Fraunces',serif;font-size:22px;font-weight:700;color:#fff;margin-bottom:10px;line-height:1.2}
+.fus-proof-card p{font-size:14px;line-height:1.7;color:rgba(255,255,255,.65)}
+.fus-proof-card p+p{margin-top:10px}
+.fus-proof-note{padding:10px 12px;border-left:3px solid rgba(233,30,140,.4);background:rgba(233,30,140,.05);border-radius:0 6px 6px 0;font-size:13px!important;color:rgba(255,255,255,.55)!important}
+.fus-proof-note em{color:#F4A5CE;font-style:normal;font-weight:700;text-transform:uppercase;letter-spacing:.5px;font-size:10.5px}
+.fus-proof-cta-row{display:flex;gap:14px;justify-content:center;margin-top:48px;flex-wrap:wrap}
+@media(max-width:720px){.fus-proof-grid{grid-template-columns:1fr}.fus-section-proof{padding:64px 0}}
 
 /* Global Lucide icon styling (replaces emojis site-wide) */
 .lc-svg{display:inline-block;vertical-align:middle;flex-shrink:0;stroke:currentColor}
