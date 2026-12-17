@@ -400,3 +400,48 @@ nav.main .cta:hover{background:var(--ed-navy)}
 .ed-home .uc-partner:hover .uc-partner-logo img{filter:grayscale(0%)}
 .ed-home .uc-partner-tag{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--ed-muted);line-height:1.4}
 .ed-home .gf-way-quotes-intro{font-size:12.5px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;color:var(--ed-muted);margin:0 0 10px}
+
+/* Voie 1 : brand leaf icon */
+.ed-home .gf-way-icon-brand{border:none;background:transparent;padding:0;width:72px;height:72px}
+.ed-home .gf-way-icon-brand img{width:100%;height:100%;object-fit:contain;border-radius:12px}
+
+/* Voie 2 : Mistral M icon */
+.ed-home .gf-way-icon-mistral{border:none;background:#111;padding:0;width:72px;height:72px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.ed-home .gf-way-icon-mistral img{width:60%;height:60%;object-fit:contain}
+
+/* Buttons that were links */
+.ed-home nav.main ul li button.cta,
+.ed-home .btn-dark[data-open-demo],
+.ed-home .btn-ghost[data-open-demo],
+.ed-home .aud-cta[type="button"],
+.ed-home .brick-cta[type="button"]{font:inherit;cursor:pointer;border:inherit;background:inherit}
+.ed-home nav.main ul li button.cta{background:var(--ed-ink);color:#fff;border:none;padding:10px 20px;border-radius:999px;font-size:13.5px;font-weight:600;letter-spacing:.2px;cursor:pointer;transition:background .2s}
+.ed-home nav.main ul li button.cta:hover{background:#000}
+
+/* Demo modal */
+.ed-modal{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px}
+.ed-modal[hidden]{display:none}
+.ed-modal-backdrop{position:absolute;inset:0;background:rgba(12,28,48,.68);backdrop-filter:blur(4px);animation:ed-fade .2s}
+.ed-modal-panel{position:relative;background:#fff;border-radius:6px;max-width:520px;width:100%;padding:44px 40px 38px;box-shadow:0 20px 60px rgba(12,28,48,.25);animation:ed-pop .22s ease-out}
+.ed-modal-panel::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#00B4A6 0%,#7B5EA7 50%,#E91E8C 100%);border-radius:6px 6px 0 0}
+@keyframes ed-fade{from{opacity:0}to{opacity:1}}
+@keyframes ed-pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.ed-modal-close{position:absolute;top:14px;right:14px;width:36px;height:36px;border:none;background:transparent;font-size:28px;line-height:1;color:var(--ed-muted);cursor:pointer;border-radius:50%;transition:background .2s,color .2s}
+.ed-modal-close:hover{background:var(--ed-warm);color:var(--ed-ink)}
+.ed-modal-eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--ed-muted);margin-bottom:14px;background:linear-gradient(90deg,#00B4A6,#7B5EA7,#E91E8C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ed-modal-panel h2{font-family:'Fraunces',serif;font-weight:500;font-size:28px;line-height:1.2;letter-spacing:-.5px;color:var(--ed-ink);margin:0 0 8px}
+.ed-modal-panel h2 em{font-style:italic;position:relative;white-space:nowrap}
+.ed-modal-panel h2 em::after{content:'';position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--ed-accent);border-radius:1px}
+.ed-modal-sub{font-size:14.5px;line-height:1.55;color:var(--ed-body);margin:0 0 26px}
+.ed-modal-choices{display:flex;flex-direction:column;gap:12px}
+.ed-modal-choice{display:flex;align-items:center;gap:16px;padding:16px 20px;background:#fff;border:1px solid var(--ed-line);border-radius:4px;text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.ed-modal-choice:hover{border-color:var(--ed-ink);transform:translateY(-1px);box-shadow:0 4px 16px rgba(12,28,48,.06)}
+.ed-modal-ico{width:44px;height:44px;border-radius:50%;background:var(--ed-warm);display:flex;align-items:center;justify-content:center;color:var(--ed-ink);flex-shrink:0}
+.ed-modal-ico svg{width:20px;height:20px}
+.ed-modal-choice-text{flex:1;min-width:0}
+.ed-modal-choice-title{font-family:'Fraunces',serif;font-weight:500;font-size:19px;color:var(--ed-ink);line-height:1.2;margin-bottom:2px}
+.ed-modal-choice-sub{font-size:14px;color:var(--ed-muted)}
+@media (max-width:600px){
+  .ed-modal-panel{padding:36px 24px 28px}
+  .ed-modal-panel h2{font-size:22px}
+}
