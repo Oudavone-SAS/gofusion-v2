@@ -67,9 +67,6 @@ const htmlLang = locale === 'fr_FR' ? 'fr-FR' : 'en-US';
     <script is:inline>
       (() => {
         if (typeof window === 'undefined') return;
-        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (prefersReduced) return;
-        document.documentElement.classList.add('js-ready');
         const io = new IntersectionObserver(
           (entries) => {
             entries.forEach((e) => {
