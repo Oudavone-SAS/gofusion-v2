@@ -459,3 +459,13 @@ nav.main .cta:hover{background:var(--ed-navy)}
 /* Mistral M: no colored bands */
 .ed-home .gf-way-icon-mistral{width:84px;height:84px}
 .ed-home .gf-way-icon-mistral img{display:block;width:100%;height:100%;object-fit:contain}
+
+/* Brick CTA external (Voir le site agentsfusion.fr) */
+.ed-home .brick-cta-ext{margin-bottom:6px}
+.ed-home .brick-cta-main{display:inline-flex;align-items:center;gap:10px}
+.ed-home .brick-cta-main svg{width:15px;height:15px;flex-shrink:0;opacity:.9}
+.ed-home .brick-ext-note{font-size:12.5px;font-style:italic;color:var(--ed-muted);margin:0 0 28px;align-self:flex-start;letter-spacing:.1px}
+
+/* Mistral M: just the logo on white, no wrapper */
+.ed-home .gf-way-icon-mistral{border:none;background:#fff;padding:0;width:84px;height:84px;border-radius:0;box-shadow:none;display:flex;align-items:center;justify-content:center}
+.ed-home .gf-way-icon-mistral img{display:block;width:100%;height:100%;object-fit:contain;background:transparent}
