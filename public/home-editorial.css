@@ -363,7 +363,8 @@ nav.main .cta:hover{background:var(--ed-navy)}
 .ed-home .gf-way-b .gf-way-tag{background:linear-gradient(90deg,#00B4A6,#7B5EA7,#E91E8C);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ed-home .gf-way-icon{width:56px;height:56px;border:1px solid var(--ed-line);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--ed-ink);margin-bottom:24px}
 .ed-home .gf-way-icon svg{width:30px;height:30px}
-.ed-home .gf-way-b .gf-way-icon{border:none;background:linear-gradient(135deg,#00B4A6 0%,#7B5EA7 50%,#E91E8C 100%);color:#fff}
+.ed-home .gf-way-b .gf-way-icon:not(.gf-way-icon-mistral):not(.gf-way-icon-brand){border:none;background:linear-gradient(135deg,#00B4A6 0%,#7B5EA7 50%,#E91E8C 100%);color:#fff}
+.ed-home .gf-way-b .gf-way-icon-mistral{background:#fff!important;border:none!important;box-shadow:none!important}
 .ed-home .gf-way h3{font-family:'Fraunces',serif;font-weight:500;font-size:28px;line-height:1.15;letter-spacing:-.6px;color:var(--ed-ink);margin-bottom:16px}
 .ed-home .gf-way-b h3{font-size:30px}
 .ed-home .gf-way-lead{font-size:15.5px;line-height:1.65;color:var(--ed-body);margin-bottom:22px}
@@ -469,3 +470,20 @@ nav.main .cta:hover{background:var(--ed-navy)}
 /* Mistral M: just the logo on white, no wrapper */
 .ed-home .gf-way-icon-mistral{border:none;background:#fff;padding:0;width:84px;height:84px;border-radius:0;box-shadow:none;display:flex;align-items:center;justify-content:center}
 .ed-home .gf-way-icon-mistral img{display:block;width:100%;height:100%;object-fit:contain;background:transparent}
+
+/* ===== External CTA system (bouton + note en dessous) ===== */
+.ed-home .ext-cta-stack{display:inline-flex;flex-direction:column;align-items:flex-start;gap:10px;margin-bottom:28px}
+.ed-home .ext-btn{display:inline-flex;align-items:center;gap:12px;padding:14px 26px;background:var(--ed-ink);color:#fff!important;border:none;border-radius:999px;font-family:inherit;font-size:14.5px;font-weight:600;letter-spacing:.2px;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+.ed-home .ext-btn::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#00B4A6 0%,#7B5EA7 50%,#E91E8C 100%);opacity:0;transition:opacity .25s}
+.ed-home .ext-btn > *{position:relative;z-index:1}
+.ed-home .ext-btn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(12,28,48,.18)}
+.ed-home .ext-btn:hover::before{opacity:1}
+.ed-home .ext-btn svg{width:16px;height:16px;flex-shrink:0;transition:transform .2s}
+.ed-home .ext-btn:hover svg{transform:translate(2px,-2px)}
+.ed-home .ext-note{font-size:12.5px;font-style:italic;color:var(--ed-muted);letter-spacing:.1px;padding-left:4px}
+
+/* On the cross band (dark), invert the ext-btn */
+.ed-home .cross .ext-btn{background:#fff;color:var(--ed-ink)!important}
+.ed-home .cross .ext-btn::before{background:linear-gradient(90deg,#00B4A6 0%,#7B5EA7 50%,#E91E8C 100%)}
+.ed-home .cross .ext-btn:hover{color:#fff!important}
+.ed-home .cross .ext-note{color:rgba(255,255,255,.72)}
