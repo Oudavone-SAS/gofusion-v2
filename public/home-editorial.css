@@ -106,8 +106,8 @@ nav.main .cta:hover{background:var(--ed-navy)}
 .brick-list li{position:relative;padding-left:28px;font-size:15px;line-height:1.65;color:var(--ed-body);margin-bottom:14px}
 .brick-list li::before{content:'';position:absolute;left:0;top:7px;width:14px;height:1.5px;background:var(--ed-accent);border-radius:2px}
 .brick-list li strong{color:var(--ed-ink);font-weight:600}
-.brick-cta{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:14px 24px;border-radius:999px;background:var(--ed-ink);color:var(--ed-paper)!important;font-weight:600;font-size:14px;text-decoration:none;transition:background .2s;margin-bottom:28px}
-.brick-cta:hover{background:var(--ed-navy)}
+.brick-cta,button.brick-cta{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:14px 24px;border:none;border-radius:999px;background:var(--ed-ink);color:var(--ed-paper)!important;font-weight:600;font-size:14px;font-family:inherit;text-decoration:none;cursor:pointer;transition:background .2s;margin-bottom:28px}
+.brick-cta:hover,button.brick-cta:hover{background:var(--ed-navy)}
 .brick-video{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:16/9;background:var(--ed-warm);border:1px solid var(--ed-line)}
 .brick-video iframe{width:100%;height:100%;border:0;display:block}
 .brick-equation{text-align:center;margin:56px auto 0;font-family:'Fraunces',serif;font-style:italic;font-weight:500;font-size:22px;color:var(--ed-ink);max-width:720px;line-height:1.5}
@@ -195,8 +195,8 @@ nav.main .cta:hover{background:var(--ed-navy)}
 .aud-list{list-style:none;padding:0;margin:0 0 28px;flex:1}
 .aud-list li{position:relative;padding-left:24px;font-size:14.5px;line-height:1.6;color:var(--ed-body);margin-bottom:12px}
 .aud-list li::before{content:'';position:absolute;left:0;top:9px;width:12px;height:1.5px;background:var(--ed-accent);border-radius:2px}
-.aud-cta{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:var(--ed-ink);color:#fff!important;font-weight:600;font-size:14px;text-decoration:none;align-self:flex-start;transition:background .2s}
-.aud-cta:hover{background:var(--ed-navy)}
+.aud-cta,button.aud-cta{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border:none;border-radius:999px;background:var(--ed-ink);color:#fff!important;font-weight:600;font-size:14px;text-decoration:none;font-family:inherit;align-self:flex-start;cursor:pointer;transition:background .2s}
+.aud-cta:hover,button.aud-cta:hover{background:var(--ed-navy)}
 @media (max-width:900px){
   .audience h2{font-size:38px}
   .aud-grid{grid-template-columns:1fr;gap:20px}
@@ -405,17 +405,13 @@ nav.main .cta:hover{background:var(--ed-navy)}
 .ed-home .gf-way-icon-brand{border:none;background:transparent;padding:0;width:72px;height:72px}
 .ed-home .gf-way-icon-brand img{width:100%;height:100%;object-fit:contain;border-radius:12px}
 
-/* Voie 2 : Mistral M icon */
-.ed-home .gf-way-icon-mistral{border:none;background:#111;padding:0;width:72px;height:72px;border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center}
-.ed-home .gf-way-icon-mistral img{width:60%;height:60%;object-fit:contain}
+/* Voie 2 : Mistral M icon (logo seul, sans fond) */
+.ed-home .gf-way-icon-mistral{border:none;background:transparent;padding:0;width:72px;height:72px;display:flex;align-items:center;justify-content:center}
+.ed-home .gf-way-icon-mistral img{width:100%;height:100%;object-fit:contain}
 
-/* Buttons that were links */
-.ed-home nav.main ul li button.cta,
-.ed-home .btn-dark[data-open-demo],
-.ed-home .btn-ghost[data-open-demo],
-.ed-home .aud-cta[type="button"],
-.ed-home .brick-cta[type="button"]{font:inherit;cursor:pointer;border:inherit;background:inherit}
-.ed-home nav.main ul li button.cta{background:var(--ed-ink);color:#fff;border:none;padding:10px 20px;border-radius:999px;font-size:13.5px;font-weight:600;letter-spacing:.2px;cursor:pointer;transition:background .2s}
+/* Buttons that were links (nav + hero contact modal triggers) */
+.ed-home .btn-dark[data-open-demo],.ed-home .btn-ghost[data-open-demo]{font-family:inherit;cursor:pointer}
+.ed-home nav.main ul li button.cta{background:var(--ed-ink);color:#fff;border:none;padding:10px 20px;border-radius:999px;font-family:inherit;font-size:13.5px;font-weight:600;letter-spacing:.2px;cursor:pointer;transition:background .2s}
 .ed-home nav.main ul li button.cta:hover{background:#000}
 
 /* Demo modal */
