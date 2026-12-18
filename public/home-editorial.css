@@ -292,7 +292,8 @@ nav.main .cta:hover{background:var(--ed-navy)}
 
 /* === Marquee logos (defilant) === */
 .ed-home .marquee-track-logos{overflow:hidden;position:relative;margin-top:28px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%)}
-.ed-home .marquee-row{display:flex;gap:64px;align-items:center;width:max-content;animation:ed-marquee 42s linear infinite}
+.ed-home .marquee-row{display:flex;gap:56px;align-items:center;width:max-content;animation:ed-marquee 28s linear infinite}
+.ed-home .marquee:hover .marquee-row{animation-play-state:paused}
 .ed-home .marquee-row img{height:38px;width:auto;max-width:150px;object-fit:contain;flex-shrink:0;filter:grayscale(100%) opacity(.65);transition:filter .3s}
 .ed-home .marquee-row img:hover{filter:grayscale(0%) opacity(1)}
 @keyframes ed-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -441,3 +442,20 @@ nav.main .cta:hover{background:var(--ed-navy)}
   .ed-modal-panel{padding:36px 24px 28px}
   .ed-modal-panel h2{font-size:22px}
 }
+
+/* External-link indicators for cross-site CTAs */
+.ed-home .cross-cta{display:inline-flex;flex-direction:column;align-items:flex-start;gap:4px;padding:16px 28px}
+.ed-home .cross-cta > span:first-child{display:inline-flex;align-items:center;gap:8px}
+.ed-home .cross-cta .ext-ico{width:16px;height:16px;flex-shrink:0;opacity:.85}
+.ed-home .cross-ext-note{font-size:11px;font-weight:500;letter-spacing:.3px;opacity:.75;margin-top:2px;text-transform:none}
+.ed-home .aud-cta-ext{display:inline-flex;align-items:center;gap:8px}
+.ed-home .aud-cta-ext svg{width:15px;height:15px}
+.ed-home .aud-ext-note{font-size:11.5px;font-weight:500;color:var(--ed-muted);margin-top:8px;letter-spacing:.2px}
+
+/* Modal icons: ensure stroke uses ink color */
+.ed-home .ed-modal-ico{background:#F5EFE4}
+.ed-modal-ico svg{width:22px;height:22px;stroke:var(--ed-ink)!important;color:var(--ed-ink)!important}
+
+/* Mistral M: no colored bands */
+.ed-home .gf-way-icon-mistral{width:84px;height:84px}
+.ed-home .gf-way-icon-mistral img{display:block;width:100%;height:100%;object-fit:contain}
